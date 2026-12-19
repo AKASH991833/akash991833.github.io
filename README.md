@@ -66,6 +66,10 @@
 
 <sub>The first screen: status bar, boot log finished, typing done, and the visitor prompt waiting. The three buttons under the window jump to projects, open the resume PDF and open the contact card.</sub>
 
+<img alt="The portfolio scrolling from the hero to the footer: hero terminal, neofetch, skill units, project grid, certificates and the contact card" src="screenshots/readme/demo.gif" width="100%">
+
+<sub>The whole page in eight seconds, captured at 1280 px: hero, about, skills, projects, certificates, contact.</sub>
+
 ## What loads
 
 <img alt="The prompt answering help and skills: available commands, then linux, bash, python, git, mysql/postgresql, networking, docker*, aws*, kubernetes*" src="screenshots/readme/prompt.png" width="100%">
